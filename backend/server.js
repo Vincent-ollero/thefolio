@@ -18,7 +18,15 @@ connectDB();
 
 // ── Middleware ────────────────────────────────────────────────
 // Allow React (port 3000) to call this server
-app.use(cors({ origin: 'http://localhost:3000', credentials: true }));
+const allowedOrigins = [
+  "http://localhost:3000",
+  process.env.CLIENT_URL // Vercel URL (set in Render later)
+].filter(Boolean);
+
+app.use(cors({
+  origin: allowedOrigins,
+  credentials: true
+}));
 
 // Parse incoming JSON request bodies
 app.use(express.json());
