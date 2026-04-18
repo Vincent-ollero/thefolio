@@ -1,5 +1,4 @@
 import { useState } from "react";
-import Nav from "../components/Nav";
 
 const GamePage = () => {
   const [guess, setGuess] = useState("");

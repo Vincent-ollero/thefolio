@@ -1,5 +1,4 @@
 import { useState } from "react";
-import Nav from "../components/Nav";
 
 const ContactPage = () => {
   const [formData, setFormData] = useState({
