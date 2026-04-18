@@ -67,10 +67,9 @@ const ProfilePage = () => {
     }
   };
 
-  // Profile image source
   const picSrc = user?.profilePic
-    ? `http://localhost:5000/uploads/${user.profilePic}`
-    : "/default-avatar.png";
+  ? `${process.env.REACT_APP_BACKEND_URL}/uploads/${user.profilePic}`
+  : "/default-avatar.png";
 
   return (
     <div className="profile-page">

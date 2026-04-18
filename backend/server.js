@@ -20,7 +20,7 @@ connectDB();
 // Allow React (port 3000) to call this server
 const allowedOrigins = [
   "http://localhost:3000",
-  process.env.CLIENT_URL // Vercel URL (set in Render later)
+  "https://thefolio-zeta.vercel.app"
 ].filter(Boolean);
 
 app.use(cors({
